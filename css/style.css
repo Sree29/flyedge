@@ -8,6 +8,7 @@
             --text-muted: #64748b;
         }
         
+        html, body { overflow-x: hidden; }
         body { font-family: 'Roboto', sans-serif; color: var(--text-dark); font-size: 15px; }
         h1, h2, h3, h4, h5, h6, .navbar-nav .nav-link, .btn { font-family: 'Inter', sans-serif; }
 
@@ -429,7 +430,7 @@
 
 /* About Page Specific Stats & Boxes */
 .stat-item { text-align: center; }
-.stat-top { display: flex; justify-content: center; align-items: center; margin-bottom: 8px; }
+.stat-top { display: flex; flex-direction: column; justify-content: center; align-items: center; margin-bottom: 8px; }
 .stat-icon { color: #012169; background-color: #f1f5f9; font-size: 26px; margin: 0 auto 15px auto; line-height: 1; width: 55px; height: 55px; display: flex; align-items: center; justify-content: center; border-radius: 50%; box-shadow: 0 4px 10px rgba(0,0,0,0.05); }
 .stat-number { font-size: 32px; font-weight: 700; color: #012169; line-height: 1; }
 .stat-label { font-size: 15px; font-weight: 600; color: #475569; text-transform: uppercase; letter-spacing: 0.5px; }
